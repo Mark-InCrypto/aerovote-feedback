@@ -1,0 +1,55 @@
+name: Data & Pool Coverage / 数据与池子反馈
+description: Report a missing pool, blank fee/APR, price mismatch, or stale chain snapshot
+title: "[Data]: "
+labels: ["data-coverage", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Do not paste private keys, seed phrases, access codes, or other private details.
+
+        Public pool pair names or gauge addresses are fine. Do not include personal wallet addresses or NFT IDs.
+  - type: dropdown
+    id: chain
+    attributes:
+      label: Chain
+      description: Which chain is affected?
+      options:
+        - Base
+        - Ethereum
+        - Robinhood
+        - Arbitrum
+        - OP Mainnet
+        - Ink
+        - Elysium
+        - Arc
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Issue type
+      options:
+        - Missing pool
+        - Blank fees or APR
+        - Token price mismatch
+        - Stale snapshot
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: pool-or-gauge
+    attributes:
+      label: Pool pair or gauge address
+      description: Public pool pair or gauge address only.
+      placeholder: TOKEN0/TOKEN1 or 0x…
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & reference
+      description: Optional. Add public context, such as the figure shown on aerovote.com versus a public reference.
+    validations:
+      required: false

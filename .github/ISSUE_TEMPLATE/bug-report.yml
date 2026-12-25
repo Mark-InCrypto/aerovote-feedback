@@ -1,0 +1,63 @@
+name: Bug Report / 问题反馈
+description: Report a calculation issue, broken UI, or unexpected behavior on aerovote.com
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Do not paste private keys, seed phrases, access codes, or other private details.
+
+        Aerovote is strictly read-only and will never ask you to connect a wallet or sign a transaction.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of aerovote.com is affected?
+      options:
+        - Pools Table
+        - Wallet / NFT Lookup
+        - 1M+ Pro
+        - Signals & Market Hours
+        - Mobile / Responsive UI
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: chains
+    attributes:
+      label: Chain(s)
+      description: Optional. For example Base, Ethereum, or several chains.
+      placeholder: Base
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe the issue, including any figures or screens that look wrong.
+      placeholder: What did you observe?
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: Optional. What did you expect to see instead?
+    validations:
+      required: false
+  - type: input
+    id: browser-device
+    attributes:
+      label: Browser & Device
+      description: Optional. For example Chrome on desktop, or Safari on iPhone.
+      placeholder: Chrome on macOS
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Screenshots / Additional context
+      description: Optional. Attach screenshots or add any other public context that helps reproduce the issue.
+    validations:
+      required: false

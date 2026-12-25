@@ -1,0 +1,49 @@
+name: Feature Request / 功能建议
+description: Suggest a new feature, metric, or workflow improvement for aerovote.com
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Do not paste private keys, seed phrases, access codes, or other private details.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which area does this request relate to?
+      options:
+        - Vote Planning & APR
+        - Wallet / NFT Lookup
+        - 1M+ Pro
+        - UI & Layout
+        - Data & Chains
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Tier context
+      description: Who is this request for?
+      options:
+        - Under 1M sAERO / Free
+        - 1M+ sAERO / Pro
+        - All users
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What are you trying to do, or what is missing today?
+      placeholder: Describe the problem or the outcome you want.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Optional. How would you like this to work?
+    validations:
+      required: false
